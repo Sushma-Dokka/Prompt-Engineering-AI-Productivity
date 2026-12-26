@@ -33,31 +33,3 @@ Draft a message using the following details.
 7. End with an appropriate closing or next step.
 8. Do not invent facts, dates, promises or commitments.
 9. Follow the specified word limit.
-
-### Expected Output
-
-- Subject (for emails)
-- Greeting
-- Main Message
-- Closing
-- Appropriate Sign-off
-
-## Example Usage
-
-**Recipient:** Internship Coordinator
-
-**Purpose:** Request information about internship opportunities
-
-**Context:** I am a Computer Science student interested in Data Analytics.
-
-**Communication Channel:** Email
-
-**Preferred Tone:** Formal and polite
-
-**Maximum Word Limit:** 150 words
-
-**Expected Result:** A professional email expressing interest in an internship and requesting further information.
-
-## Reusability
-
-The same template can be used for internship requests, job applications, follow-ups, professional messages, customer communication and other situations by changing the input details.
