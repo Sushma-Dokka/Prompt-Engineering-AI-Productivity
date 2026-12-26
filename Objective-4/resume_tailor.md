@@ -31,24 +31,3 @@ Review the candidate's profile and compare it with the target opportunity.
 8. Maintain factual accuracy.
 9. Never invent qualifications, skills, projects, achievements or work experience.
 
-### Expected Output
-
-- Profile Strengths
-- Skill and Requirement Gaps
-- Recommended Improvements
-- Improved Resume Points
-- Relevant Keywords
-
-## Example Usage
-
-**Candidate Profile:** A Computer Science student with knowledge of Python, SQL and Java, along with an academic dashboard project.
-
-**Target Role:** Data Analytics Intern
-
-**Opportunity Description:** An internship requiring basic SQL, data analysis and visualization skills.
-
-**Expected Result:** A comparison of the candidate's skills with the opportunity requirements and suggestions for improving the resume.
-
-## Reusability
-
-The template can be reused for internships, full-time jobs, different technical roles and professional profile improvements by changing the candidate profile and target opportunity.
