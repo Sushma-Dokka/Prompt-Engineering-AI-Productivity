@@ -32,26 +32,3 @@ Your task is to summarize the content provided below.
 6. Use language appropriate for the target audience.
 7. Do not introduce information that is not present in the original content.
 8. Follow the specified output format and word limit.
-
-### Expected Output
-
-- Brief Summary
-- Main Points
-- Important Findings
-- Action Items or Conclusions (if applicable)
-
-## Example Usage
-
-**Input:** A lengthy article explaining the applications of data analytics in healthcare.
-
-**Audience:** College students
-
-**Output Format:** Bullet points
-
-**Word Limit:** 100 words
-
-**Expected Result:** A concise summary covering the important applications without unnecessary details.
-
-## Reusability
-
-Replace the input content, audience, output format and word limit to summarize different types of information across different domains.
