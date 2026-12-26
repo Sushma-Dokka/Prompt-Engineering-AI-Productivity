@@ -37,30 +37,3 @@ Help solve the following programming task.
 8. Consider relevant edge cases.
 9. Avoid unnecessary complexity.
 10. Do not claim that code has been executed unless it has actually been tested.
-
-### Expected Output
-
-- Problem Understanding
-- Identified Errors (if applicable)
-- Corrected or Generated Code
-- Explanation
-- Sample Input and Output
-- Edge Cases
-
-## Example Usage
-
-**Programming Language:** Python
-
-**Task:** Write a program to check whether a number is prime.
-
-**Existing Code:** Not provided.
-
-**Error Message:** Not applicable.
-
-**Expected Behavior:** Display whether the entered number is prime or not.
-
-**Expected Result:** A simple Python program with an explanation and sample outputs.
-
-## Reusability
-
-The template can be used for code generation, debugging, code explanation, optimization and problem-solving across different programming languages.
