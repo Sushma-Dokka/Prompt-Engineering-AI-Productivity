@@ -22,7 +22,7 @@ The templates are designed to work across different domains, including education
 
 The Python notebook `Objective4_AI_Productivity_Toolkit.ipynb` demonstrates the practical implementation of the toolkit.
 
-Link to Objective4_AI_Productivity_Toolkit.ipynb : [https://colab.research.google.com/drive/1_8GMQm4Z7xfolvS9bePeKhS03lGqg7Bb?usp=sharing](url)
+Open Objective 4 Google Colab Notebook-(https://colab.research.google.com/drive/1_8GMQm4Z7xfolvS9bePeKhS03lGqg7Bb?usp=sharing)
 
 It provides an interactive prompt generator that:
 
