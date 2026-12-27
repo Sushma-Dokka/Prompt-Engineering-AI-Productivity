@@ -14,7 +14,7 @@ In this objective, different prompts were designed and tested for structured dat
 
 Act as a data extraction assistant. Extract the following student information and return it strictly in valid JSON format.
 
-Student: Ananya  
+Student: Alex
 Age: 20  
 Department: Computer Science  
 CGPA: 9.2  
@@ -26,7 +26,7 @@ Use the keys: name, age, department, cgpa and status. Return only JSON.
 
 ```json
 {
-  "name": "Ananya",
+  "name": "Alex",
   "age": 20,
   "department": "Computer Science",
   "cgpa": 9.2,
